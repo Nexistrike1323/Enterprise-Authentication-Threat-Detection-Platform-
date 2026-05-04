@@ -1,0 +1,11 @@
+# For high-speed data structures and potential log parsing
+pip install pandas 
+
+# If we add geographic 'Impossible Travel' detection later
+pip install geopy 
+
+# To handle requests to Threat Intel APIs (like AbuseIPDB)
+pip install requests 
+
+# Update the file
+pip freeze > requirements.txt
